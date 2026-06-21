@@ -274,7 +274,7 @@ require_once 'config.php';
             <div class="overlay"><span>Nasi Ayam Komplit</span></div>
         </div>
         <div class="gallery-item">
-            <img src="foto/estehmanis.jfif" alt="Gallery 5" loading="lazy">
+            <img src="foto/es teh manis.jfif" alt="Gallery 5" loading="lazy">
             <div class="overlay"><span>Es Teh Manis</span></div>
         </div>
     </div>
